@@ -8,7 +8,9 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#0E1116",
-    "platforms": ["android"],
+    "platforms": [
+      "android"
+    ],
     "android": {
       "package": "com.lucaskaiut.disallowcall",
       "adaptiveIcon": {
@@ -29,6 +31,17 @@
         }
       ],
       "expo-router"
-    ]
+    ],
+    "owner": "lucaskaiut",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "97743ffd-67c8-4a84-a84c-4d8be2dccbdd"
+      }
+    }
   }
 }
